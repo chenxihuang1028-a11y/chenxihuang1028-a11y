@@ -2,7 +2,7 @@
 
 **Building AI in Silicon Valley — in public.**
 
-Ex-Quant Fund GP · ECCV Author 2026 · 300K+ community. Twice a week I ship **AI agents & skills**.
+CPO @ FinchAI (50K+ users) · Ex-Quant Fund GP · ECCV 2026 · 300K+ followers · Runs 2%TECH (170K+ AI builders). Twice a week I ship **AI agents & skills**.
 
 ![Profile views](https://komarev.com/ghpvc/?username=chenxihuang1028-a11y&label=Profile%20views&color=0e75b6&style=flat)
 
